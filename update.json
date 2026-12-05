@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.0.1",
+  "latestVersionCode": 1,
+  "latestVersionName": "1.0.0",
   "changelog": "• Initial release of TunesWave\n• Ad-free music streaming & offline downloads\n• Liquid Glass UI, Crossfade & Auto-Radio",
   "downloadUrl": "https://github.com/deepakthanu/tuneswave-updates/releases/latest/download/TunesWave.apk",
   "forceUpdate": false
